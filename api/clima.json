@@ -1,0 +1,82 @@
+{
+ "versao": 1,
+ "gerado": "2027-01-02T09:34-03:00",
+ "centro": {
+  "nome": "Maringá",
+  "lat": -23.42,
+  "lon": -51.93
+ },
+ "rastreador": {
+  "ativo": true,
+  "ate": null
+ },
+ "padrao": {
+  "calculado": "2027-01-02T09:33-03:00",
+  "inicio": "2027-01-02T09:00-03:00",
+  "fim": "2027-01-02T18:00-03:00",
+  "tempestade_vendaval": 3,
+  "supercelulas": 1,
+  "fenomenos_severos": 1
+ },
+ "tempestade": null,
+ "raios": {
+  "dados_ate": "2027-01-02T09:29-03:00",
+  "cobertura": 1.0,
+  "km50_30min": 0,
+  "km20_30min": 0,
+  "km100_30min": 0,
+  "mais_proximo_km": null
+ },
+ "avisos": {
+  "consulta": "2027-01-02T09:33-03:00",
+  "falhas": [],
+  "lista": [
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2027-01-02T00:00-03:00",
+    "fim": "2027-01-02T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56944): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   },
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2027-01-02T09:00-03:00",
+    "fim": "2027-01-02T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56958): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   },
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2027-01-03T00:00-03:00",
+    "fim": "2027-01-03T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56962): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   },
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2027-01-04T00:00-03:00",
+    "fim": "2027-01-05T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56965): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   }
+  ]
+ },
+ "sbmg": {
+  "hora": "2027-01-02T09:00-03:00",
+  "temp_c": 22.0,
+  "orvalho_c": 20.0,
+  "vento_kmh": 15.0,
+  "rajada_kmh": null,
+  "direcao_graus": 160.0,
+  "qnh_hpa": 1016.9
+ },
+ "nota": "Página pessoal, não oficial. Raios estimados pelo satélite GOES-19 (GLM). Avisos oficiais: Defesa Civil (199), INMET, SIMEPAR."
+}
