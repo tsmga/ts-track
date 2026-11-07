@@ -1,0 +1,91 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Tempestades em Maringá</title>
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--ink:#16202a;--mut:#5b6875;--line:#dce2e8;--acc:#1f5f8b;--al:#fff4e5;--alb:#e07a00;
+--v:#28963c;--a:#f5cd00;--l:#f07d00;--r:#c3191e;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0f151b;--card:#18212a;--ink:#e3e9ef;--mut:#9aa7b4;--line:#2b3742;--acc:#7db7e0;--al:#3a2a12;--alb:#f0a040}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:12px max(16px,env(safe-area-inset-left)) 0}
+h1{font-size:19px;margin:0 0 2px}.sub0{font-size:12px;color:var(--mut);margin:0 0 8px}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -4px}nav a{flex:none;padding:8px 11px;border-radius:16px 16px 0 0;color:var(--mut);text-decoration:none;font-weight:600;font-size:14px}
+nav a.on{background:var(--bg);color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:12px max(16px,env(safe-area-inset-left)) 40px}
+section.tab{display:none}section.tab.on{display:grid;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:8px}
+h2{font-size:17px;margin:4px 0 0}h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0}
+p{margin:0}.small{font-size:13px;color:var(--mut)}.muted{color:var(--mut)}
+.b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.03em;padding:3px 6px;border-radius:3px;color:#fff;margin:0 2px;white-space:nowrap}
+.b1{background:var(--v)}.b2{background:var(--a);color:#111}.b3{background:var(--l)}.b4{background:var(--r)}
+.lv{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}.sub{font-size:13px;color:var(--mut);margin-top:-6px}
+.state{display:flex;gap:8px;align-items:center;font-size:14px;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.state.off{background:#b00;color:#fff;border:0;display:block}.dot{width:9px;height:9px;border-radius:50%;background:var(--v);flex:none}
+.alert{background:var(--al);border:1px solid var(--alb);border-left:5px solid var(--alb);border-radius:10px;padding:10px 12px;display:grid;gap:4px}
+.alert .k{font-size:12px;font-weight:700;color:var(--alb);text-transform:uppercase;letter-spacing:.05em}
+.list{margin:0;padding-left:18px;display:grid;gap:6px}
+figure{margin:0}figure img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:#fff}
+.lg{display:flex;gap:12px;align-items:center}.lg img{width:64px;height:64px;flex:none}
+.bars{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;height:210px}
+.bar{display:grid;grid-template-rows:1fr auto auto auto 1fr;height:100%;text-align:center;font-size:11px;color:var(--mut)}
+.bar i{align-self:end;display:block;background:#e3b51e;border-radius:3px 3px 0 0}.bar i.r{align-self:start;background:#d23c2c;border-radius:0 0 3px 3px}.bar i.z{background:var(--line)}.bar .n{color:var(--ink);font-weight:600}.bar .n.r{color:#d23c2c}
+.itab{display:grid;gap:4px}.ih{display:grid;grid-template-columns:5.5em 1fr 1fr;font-size:12px;color:var(--mut);padding:0 10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px}summary{display:grid;grid-template-columns:5.5em 1fr 1fr;align-items:center;padding:7px 10px;cursor:pointer;list-style:none}
+summary .b{justify-self:start}summary::-webkit-details-marker{display:none}
+details .two{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 10px 10px;font-size:13px}
+.crit{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:2px}.crit .y{color:var(--ink)}.crit .n{color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.obs th{font-weight:500;color:var(--mut)}.scroll{overflow-x:auto}.sc{font-size:13px;font-variant-numeric:tabular-nums}.sc td,.sc th{white-space:nowrap}
+.foot{font-size:12px;color:var(--mut);text-align:center;margin-top:10px}
+.wip{border-style:dashed}
+.anim{display:grid}.anim img{grid-area:1/1}.anim img[hidden]{display:block;visibility:hidden}
+.ctl{display:flex;gap:10px;align-items:center}.ctl input{flex:1;accent-color:var(--acc)}.ctl .fr{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums;min-width:3.2em;text-align:right}
+.play{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;cursor:pointer;flex:none}
+@media (max-width:520px){details .two{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Tempestades em Maringá</h1><p class="sub0">Página não oficial · estimativas automáticas · atualizada 26/12 07:16 (hora local)</p>
+<nav id="nav"><a href="#agora">Agora</a><a href="#vigilancia">Vigilância</a><a href="#scout">Scout</a><a href="#sobre">Sobre</a></nav></header>
+<main>
+<section class="tab" id="t-agora">
+<div class="state off"><b>Rastreamento de tempestades inativo.</b> O monitoramento é ligado sozinho quando o GFS indica risco a ≤ 2 dias ou quando há um salto de raios perto de Maringá (conferido a cada 30 min). Veja a aba Scout.</div>
+
+</section>
+
+<section class="tab" id="t-vigilancia">
+<div class="state off"><b>Rastreamento de tempestades inativo.</b> O monitoramento é ligado sozinho quando o GFS indica risco a ≤ 2 dias ou quando há um salto de raios perto de Maringá (conferido a cada 30 min). Veja a aba Scout.</div>
+</section>
+
+<section class="tab" id="t-scout"><section class="card"><h3>Plano do monitoramento</h3>
+<p>Rastreamento inativo.</p>
+<p class="small">Pico de risco no GFS de 2026-12-26T06:00 UTC: 2026-12-29T21:00  (29/12 18h local; STP 0.57, SCP 4.6, nível alto). Janela: 29/12 18h → 30/12 00h.</p></section>
+<section class="card"><h3>Risco nos próximos dias (GFS, ≤ 75 km de Maringá)</h3>
+<div class="scroll"><table class="sc"><tr><th>hora local</th><th>índice</th><th>nível</th><th>STP</th><th>SCP</th><th>dBZ ≤ 100 km</th></tr><tr><td>26/12 09h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>26/12 12h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>4.5</td></tr><tr><td>26/12 15h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>26/12 18h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-11.9</td></tr><tr><td>26/12 21h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>3.2</td></tr><tr><td>27/12 00h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>27/12 03h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>27/12 06h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>27/12 09h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>27/12 12h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>27/12 15h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>27/12 18h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-19.6</td></tr><tr><td>27/12 21h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>14.3</td></tr><tr><td>28/12 00h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>29.8</td></tr><tr><td>28/12 03h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>31.6</td></tr><tr><td>28/12 06h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>30.2</td></tr><tr><td>28/12 09h</td><td>0.05</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.5</td><td>13.0</td></tr><tr><td>28/12 12h</td><td>0.21</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>2.1</td><td>22.6</td></tr><tr><td>28/12 15h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>17.6</td></tr><tr><td>28/12 18h</td><td>0.34</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>3.4</td><td>-20.0</td></tr><tr><td>28/12 21h</td><td>0.65</td><td><span class="b b3">moderado</span></td><td>0.34</td><td>3.1</td><td>-20.0</td></tr><tr><td>29/12 00h</td><td>0.24</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>2.4</td><td>-9.8</td></tr><tr><td>29/12 03h</td><td>0.26</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>2.6</td><td>21.0</td></tr><tr><td>29/12 06h</td><td>0.27</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>2.7</td><td>-19.5</td></tr><tr><td>29/12 09h</td><td>0.22</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>2.2</td><td>-17.6</td></tr><tr><td>29/12 12h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>29/12 15h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-14.5</td></tr><tr><td>29/12 18h</td><td>1.03</td><td><span class="b b1">alto</span></td><td>0.57</td><td>4.6</td><td>-19.3</td></tr><tr><td>29/12 21h</td><td>0.90</td><td><span class="b b3">moderado</span></td><td>0.54</td><td>3.5</td><td>-20.0</td></tr><tr><td>30/12 00h</td><td>0.60</td><td><span class="b b3">moderado</span></td><td>0.17</td><td>4.3</td><td>-20.0</td></tr><tr><td>30/12 03h</td><td>0.30</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>3.0</td><td>14.3</td></tr><tr><td>30/12 06h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>37.6</td></tr><tr><td>30/12 09h</td><td>0.30</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>3.0</td><td>-18.1</td></tr><tr><td>30/12 12h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>30/12 15h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>30/12 18h</td><td>0.00</td><td><span class="b b1">nenhum</span></td><td>0.00</td><td>0.0</td><td>-20.0</td></tr><tr><td>30/12 21h</td><td>0.22</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>2.2</td><td>-20.0</td></tr><tr><td>31/12 00h</td><td>0.39</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>3.9</td><td>-20.0</td></tr><tr><td>31/12 03h</td><td>0.13</td><td><span class="b b2">fraco</span></td><td>0.00</td><td>1.3</td><td>-20.0</td></tr></table></div>
+<p class="small">Índice = STP + 0,1·SCP; ≥ 0,5 (ou refletividade simulada ≥ 40 dBZ) liga o rastreamento. Estimativa automática.</p></section>
+<section class="card"><h3>Raios nas últimas 6 h (GLM)</h3><figure><img src="fig/raios_mapa.webp?v=202612261016" alt="Mapa de raios das últimas 6 horas" loading="lazy"></figure>
+<p class="small">Raios a ≤ 100 km nas 6 h até 26/12 07:16: 0. Última checagem (26/12 07:16): 0 raio(s) a ≤ 100 km nos últimos 30 min (0 nos 30 min anteriores), 0 a ≤ 50 km. Com o rastreamento parado, os raios são conferidos a cada 30 min. O rastreamento liga por 6 h quando há um salto de raios (20 ou mais a ≤ 100 km de Maringá em 30 min, e pelo menos o triplo dos 30 min anteriores) ou 3 ou mais raios a ≤ 50 km em 30 min. Nas tempestades de novembro, isso aconteceu de 0 a 6,5 h antes da chegada a Maringá (mediana em torno de 2 h). Raios estimados pelo satélite GOES-19 (GLM).</p></section>
+<section class="card player" id="animf17"><h3>Raios · animação das últimas 6 h</h3>
+<figure class="anim"><img src="fig/raios6h_202612260400.webp?v=202612261016" alt="Mapa de raios, quadro 1 de 25"><img data-src="fig/raios6h_202612260415.webp?v=202612261016" alt="Mapa de raios, quadro 2 de 25" hidden><img data-src="fig/raios6h_202612260430.webp?v=202612261016" alt="Mapa de raios, quadro 3 de 25" hidden><img data-src="fig/raios6h_202612260445.webp?v=202612261016" alt="Mapa de raios, quadro 4 de 25" hidden><img data-src="fig/raios6h_202612260500.webp?v=202612261016" alt="Mapa de raios, quadro 5 de 25" hidden><img data-src="fig/raios6h_202612260515.webp?v=202612261016" alt="Mapa de raios, quadro 6 de 25" hidden><img data-src="fig/raios6h_202612260530.webp?v=202612261016" alt="Mapa de raios, quadro 7 de 25" hidden><img data-src="fig/raios6h_202612260545.webp?v=202612261016" alt="Mapa de raios, quadro 8 de 25" hidden><img data-src="fig/raios6h_202612260600.webp?v=202612261016" alt="Mapa de raios, quadro 9 de 25" hidden><img data-src="fig/raios6h_202612260615.webp?v=202612261016" alt="Mapa de raios, quadro 10 de 25" hidden><img data-src="fig/raios6h_202612260630.webp?v=202612261016" alt="Mapa de raios, quadro 11 de 25" hidden><img data-src="fig/raios6h_202612260645.webp?v=202612261016" alt="Mapa de raios, quadro 12 de 25" hidden><img data-src="fig/raios6h_202612260700.webp?v=202612261016" alt="Mapa de raios, quadro 13 de 25" hidden><img data-src="fig/raios6h_202612260715.webp?v=202612261016" alt="Mapa de raios, quadro 14 de 25" hidden><img data-src="fig/raios6h_202612260730.webp?v=202612261016" alt="Mapa de raios, quadro 15 de 25" hidden><img data-src="fig/raios6h_202612260745.webp?v=202612261016" alt="Mapa de raios, quadro 16 de 25" hidden><img data-src="fig/raios6h_202612260800.webp?v=202612261016" alt="Mapa de raios, quadro 17 de 25" hidden><img data-src="fig/raios6h_202612260815.webp?v=202612261016" alt="Mapa de raios, quadro 18 de 25" hidden><img data-src="fig/raios6h_202612260830.webp?v=202612261016" alt="Mapa de raios, quadro 19 de 25" hidden><img data-src="fig/raios6h_202612260845.webp?v=202612261016" alt="Mapa de raios, quadro 20 de 25" hidden><img data-src="fig/raios6h_202612260900.webp?v=202612261016" alt="Mapa de raios, quadro 21 de 25" hidden><img data-src="fig/raios6h_202612260915.webp?v=202612261016" alt="Mapa de raios, quadro 22 de 25" hidden><img data-src="fig/raios6h_202612260930.webp?v=202612261016" alt="Mapa de raios, quadro 23 de 25" hidden><img data-src="fig/raios6h_202612260945.webp?v=202612261016" alt="Mapa de raios, quadro 24 de 25" hidden><img data-src="fig/raios6h_202612261000.webp?v=202612261016" alt="Mapa de raios, quadro 25 de 25" hidden></figure>
+<div class="ctl"><button type="button" class="play" aria-label="Animar">▶</button><input type="range" min="0" max="24" value="0" aria-label="Quadro"><span class="fr">1/25</span></div>
+<p class="small">25 quadros de 01:00 a 07:00; cada quadro é o mapa acima como estava naquele horário (raios das 6 h anteriores), a cada 15 min. ▶ anima em repetição; ❚❚ pausa.</p></section></section>
+
+<section class="tab" id="t-sobre"><section class="card"><h3>Sobre</h3>
+<p>Página pessoal e não oficial que acompanha o risco de tempestades em Maringá com dados de satélite (GOES-19), raios (GLM), estações e o modelo GFS. Tudo o que não é medição é estimativa automática.</p>
+<p>Avisos oficiais: Defesa Civil (199), INMET e SIMEPAR.</p>
+<p class="small">Página gerada automaticamente pelo programa TS-Track Maringá.</p></section>
+<section class="card"><h3>Como as estimativas acertaram</h3><figure><img src="fig/acerto.webp?v=202612261016" alt="Como as estimativas acertaram" loading="lazy"></figure>
+<p class="small">Relatórios emitidos pelo monitoramento comparados com o observado na janela de cada um (trovoada no METAR SBMG). Janelas com previsão de até 12 h.</p></section></section>
+<p class="foot">Horários locais (Brasília). Dados: NOAA GOES-19, GFS/NCEP, METAR SBMG, INMET, Defesa Civil PR.</p>
+</main>
+<script>
+(function(){var ids=["agora","vigilancia","scout","sobre"];
+function show(){var h=(location.hash||"#agora").slice(1);if(ids.indexOf(h)<0)h="agora";
+ids.forEach(function(i){document.getElementById("t-"+i).classList.toggle("on",i===h)});
+document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});window.scrollTo(0,0)}
+window.addEventListener("hashchange",show);show()})();
+document.querySelectorAll(".player").forEach(function(c){
+var im=c.querySelectorAll(".anim img"),b=c.querySelector(".play"),r=c.querySelector("input"),f=c.querySelector(".fr"),i=0,t=null;
+function go(k){im[i].hidden=true;i=k;var e=im[i];if(!e.src&&e.dataset.src)e.src=e.dataset.src;e.hidden=false;r.value=i;f.textContent=(i+1)+"/"+im.length}
+function load(){im.forEach(function(e){if(!e.getAttribute("src")&&e.dataset.src)e.src=e.dataset.src})}
+function step(){go((i+1)%im.length);t=setTimeout(step,i===im.length-1?1500:400)}
+function stop(){clearTimeout(t);t=null;b.textContent="▶";b.setAttribute("aria-label","Animar")}
+b.addEventListener("click",function(){if(t){stop()}else{load();b.textContent="❚❚";b.setAttribute("aria-label","Pausar");t=setTimeout(step,400)}});
+r.addEventListener("input",function(){stop();load();go(+r.value)})});
+</script></body></html>

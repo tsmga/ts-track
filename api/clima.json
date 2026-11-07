@@ -1,0 +1,75 @@
+{
+ "versao": 1,
+ "gerado": "2026-12-26T10:25-03:00",
+ "centro": {
+  "nome": "Maringá",
+  "lat": -23.42,
+  "lon": -51.93
+ },
+ "rastreador": {
+  "ativo": false,
+  "ate": null
+ },
+ "padrao": null,
+ "tempestade": null,
+ "raios": {
+  "dados_ate": "2026-12-26T10:24-03:00",
+  "cobertura": 1.0,
+  "km50_30min": 0,
+  "km20_30min": 0,
+  "km100_30min": 0,
+  "mais_proximo_km": null
+ },
+ "avisos": {
+  "consulta": "2026-12-26T07:16-03:00",
+  "falhas": [],
+  "lista": [
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2026-12-26T00:00-03:00",
+    "fim": "2026-12-26T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56815): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   },
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2026-12-27T00:00-03:00",
+    "fim": "2026-12-27T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56864): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   },
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2026-12-27T00:00-03:00",
+    "fim": "2026-12-27T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56845): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   },
+   {
+    "fonte": "INMET",
+    "nivel": 2,
+    "cor": "amarelo",
+    "inicio": "2026-12-28T00:00-03:00",
+    "fim": "2026-12-28T23:59-03:00",
+    "evento": "Tempestade",
+    "texto": "Tempestade -- Perigo Potencial (INMET nº 56850): Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo."
+   }
+  ]
+ },
+ "sbmg": {
+  "hora": "2026-12-25T20:00-03:00",
+  "temp_c": 29.0,
+  "orvalho_c": 22.0,
+  "vento_kmh": 13.0,
+  "rajada_kmh": null,
+  "direcao_graus": 20.0,
+  "qnh_hpa": 1010.8
+ },
+ "nota": "Página pessoal, não oficial. Raios estimados pelo satélite GOES-19 (GLM). Avisos oficiais: Defesa Civil (199), INMET, SIMEPAR."
+}
